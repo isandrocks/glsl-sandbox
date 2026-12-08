@@ -41,7 +41,7 @@ export const injectUniforms = (
 ): string => {
   try {
     const precisionMatch = code.match(/precision\s+\w+\s+float;/);
-    if (!precisionMatch) {
+    if (!precisionMatch || precisionMatch.index === undefined) {
       console.warn("[injectUniforms] No precision statement found");
       return code;
     }
@@ -60,7 +60,7 @@ export const injectUniforms = (
       return code;
     }
 
-    const insertPos = precisionMatch.index! + precisionMatch[0].length;
+    const insertPos = precisionMatch.index + precisionMatch[0].length;
     const uniformDecls = filteredUniforms
       .map((u) => {
         const uniformType = u.type || "float";

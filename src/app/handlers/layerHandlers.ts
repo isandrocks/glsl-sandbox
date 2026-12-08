@@ -97,10 +97,11 @@ export const createLayerHandlers = (
 
     // If opacity changed, update uniform
     if (updates.opacity !== undefined) {
+      const nextOpacity = updates.opacity;
       const uniformName = `u_${layerId}_opacity`;
       setDynamicUniforms((prev) =>
         prev.map((u) =>
-          u.name === uniformName ? { ...u, value: updates.opacity! } : u,
+          u.name === uniformName ? { ...u, value: nextOpacity } : u,
         ),
       );
     }

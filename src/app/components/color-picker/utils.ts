@@ -107,7 +107,7 @@ export const toHex = (val: number): string =>
  */
 export const parseHexInput = (
   input: string,
-  currentAlpha: number = 1,
+  currentAlpha = 1,
 ): { r: number; g: number; b: number; a: number } | null => {
   // Remove # if present and get valid hex characters
   const cleaned = input.replace(/[^0-9a-fA-F]/g, "");

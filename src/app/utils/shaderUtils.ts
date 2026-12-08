@@ -91,9 +91,9 @@ export const validateUniformConfig = (config: {
 export const calculateCaptureResolution = (
   targetWidth: number,
   targetHeight: number,
-  supersampleMultiplier: number = 3,
-  maxRenderSize: number = 4096,
-  minRenderSize: number = 512,
+  supersampleMultiplier = 3,
+  maxRenderSize = 4096,
+  minRenderSize = 512,
 ): { width: number; height: number } => {
   // Calculate target render size with supersampling
   let captureWidth = targetWidth * supersampleMultiplier;

@@ -403,7 +403,7 @@ const createWindow = () => {
   const mainWindow = new BrowserWindow({
     width: 825,
     height: 610,
-    title: 'GLSL Studio',
+    title: 'GLSL Sandbox',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,

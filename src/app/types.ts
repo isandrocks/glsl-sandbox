@@ -1,5 +1,5 @@
 /**
- * Shared type definitions for GLSL Studio
+ * Shared type definitions for GLSL Sandbox
  */
 
 // ============================================================================

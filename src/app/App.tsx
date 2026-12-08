@@ -317,7 +317,7 @@ const App: React.FC = () => {
           <div className="flex items-center gap-3">
             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             <span className="text-xs font-bold text-gray-300">
-              Shader Studio
+              GLSL Sandbox
             </span>
           </div>
           <div className="flex items-center gap-2">
@@ -420,11 +420,11 @@ const App: React.FC = () => {
           >
             Live shader preview above • Adjust parameters in real-time •{" "}
             <a
-              href="https://github.com/isandrocks/ShaderStudio/issues"
+              href="https://github.com/isandrocks/glsl-sandbox/issues"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Report a issue
+              Report an issue
             </a>
           </p>
 

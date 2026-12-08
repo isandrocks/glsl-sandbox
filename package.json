@@ -1,8 +1,8 @@
 {
-  "name": "glstudio_elec",
-  "productName": "GLSL Studio",
+  "name": "glsl-sandbox",
+  "productName": "GLSL Sandbox",
   "version": "1.0.0",
-  "description": "My Electron application description",
+  "description": "A standalone desktop GLSL shader studio built with Electron, React, and WebGL for creating real-time procedural backgrounds, textures, and animations.",
   "main": ".vite/build/main.js",
   "private": true,
   "scripts": {
@@ -10,12 +10,32 @@
     "package": "electron-forge package",
     "make": "electron-forge make",
     "publish": "electron-forge publish",
-    "lint": "eslint --ext .ts,.tsx ."
+    "lint": "eslint --ext .ts,.tsx .",
+    "lint:fix": "eslint --ext .ts,.tsx --fix .",
+    "fmt": "prettier --write src/"
   },
-  "keywords": [],
+  "keywords": [
+    "glsl",
+    "shader",
+    "webgl",
+    "electron",
+    "desktop-app",
+    "procedural-generation",
+    "graphics",
+    "creative-coding",
+    "react",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/isandrocks/glsl-sandbox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isandrocks/glsl-sandbox/issues"
+  },
+  "homepage": "https://github.com/isandrocks/glsl-sandbox#readme",
   "author": {
-    "name": "iSandRocks",
-    "email": "sean.h1313@gmail.com"
+    "name": "iSandRocks"
   },
   "license": "MIT",
   "devDependencies": {
