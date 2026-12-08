@@ -1,6 +1,9 @@
 {
   "compilerOptions": {
-    "target": "ESNext",
+    "target": "ES6",
+    "lib": ["es6", "dom"],
+    "jsx": "react",
+    "strict": true,
     "module": "commonjs",
     "allowJs": true,
     "skipLibCheck": true,
@@ -9,7 +12,12 @@
     "sourceMap": true,
     "baseUrl": ".",
     "outDir": "dist",
+    "paths": {
+      "src/*": ["src/*"]
+    },
     "moduleResolution": "node",
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
   }
 }

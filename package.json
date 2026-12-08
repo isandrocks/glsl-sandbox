@@ -35,9 +35,27 @@
     "eslint": "^8.57.1",
     "eslint-plugin-import": "^2.32.0",
     "typescript": "~4.5.4",
-    "vite": "^5.4.21"
+    "vite": "^7.3.1"
   },
   "dependencies": {
-    "electron-squirrel-startup": "^1.0.1"
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/react": "^19.2.4",
+    "@types/react-dom": "^19.2.3",
+    "ace-builds": "^1.43.4",
+    "electron-squirrel-startup": "^1.0.1",
+    "prettier": "^3.6.2",
+    "prettier-plugin-classnames": "^0.8.5",
+    "prettier-plugin-tailwindcss": "^0.7.1",
+    "react": "^19.2.4",
+    "react-ace": "^14.0.1",
+    "react-colorful": "^5.6.1",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.18"
+  },
+  "prettier": {
+    "plugins": [
+      "prettier-plugin-tailwindcss",
+      "prettier-plugin-classnames"
+    ]
   }
 }

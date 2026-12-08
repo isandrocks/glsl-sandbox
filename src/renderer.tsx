@@ -26,7 +26,22 @@
  * ```
  */
 
-import './index.css';
+
+
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './app/App'; // Import your main component
+
+// Import your global styles if you have them, e.g.:
+// import './index.css';
+
+import './styles.css';
+
+const container = document.getElementById("root");
+if (container) {
+  const root = createRoot(container);
+  root.render(<App />);
+}
 
 console.log(
   '👋 This message is being logged by "renderer.ts", included via Vite',
